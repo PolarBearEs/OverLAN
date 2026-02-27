@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: 222.2 84% 4.9%;
+  --color-foreground: 210 40% 98%;
+}
+
+@layer base {
+  html, body {
+    @apply h-full w-full overflow-x-hidden bg-slate-950 m-0 p-0;
+  }
+  
+  #root {
+    @apply min-h-full flex flex-col;
+  }
+}
+
+@layer utilities {
+  .bg-background {
+    background-color: hsl(var(--color-background));
+  }
+
+  .text-foreground {
+    color: hsl(var(--color-foreground));
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
