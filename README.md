@@ -62,6 +62,11 @@ devices:
     protocol: "snmp"
 ```
 
+#### Note on OPNsense Permissions
+When creating the API Key in OPNsense (**System > Access > Users**), the user must have at least the following privileges assigned:
+- `Status: Interfaces`
+- `Diagnostics: System Activity`
+
 The supported values for `brand` maps to the custom Python drivers in `core/drivers/` (e.g. `hasivo`, `onti`, `opnsense`, `tplink`).
 
 ### 3. Run the Backend Server
